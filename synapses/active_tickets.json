@@ -1,5 +1,5 @@
 {
-    "total_active": 130,
+    "total_active": 141,
     "tickets": [
         {
             "ticket_id": "TICKET-EP5-A1-0x071b78",
@@ -779,6 +779,72 @@
             "ticket_id": "TICKET-EP147-A130-0x72c825",
             "artifact_id": 130,
             "tier_price_usd": 0.2,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP148-A131-0x8b2340",
+            "artifact_id": 131,
+            "tier_price_usd": 0.5,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP149-A132-0x2a2423",
+            "artifact_id": 132,
+            "tier_price_usd": 1.0,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP151-A133-0x27787f",
+            "artifact_id": 133,
+            "tier_price_usd": 0.2,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP152-A134-0x9e90a5",
+            "artifact_id": 134,
+            "tier_price_usd": 0.5,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP153-A135-0xcea706",
+            "artifact_id": 135,
+            "tier_price_usd": 1.0,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP154-A136-0x57f18f",
+            "artifact_id": 136,
+            "tier_price_usd": 0.2,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP155-A137-0x885ca2",
+            "artifact_id": 137,
+            "tier_price_usd": 0.5,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP156-A138-0x23559c",
+            "artifact_id": 138,
+            "tier_price_usd": 1.0,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP157-A139-0x2458c9",
+            "artifact_id": 139,
+            "tier_price_usd": 0.2,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP158-A140-0x460278",
+            "artifact_id": 140,
+            "tier_price_usd": 0.5,
+            "patron_wallet": "Community_Patron_Holder"
+        },
+        {
+            "ticket_id": "TICKET-EP159-A141-0xd86289",
+            "artifact_id": 141,
+            "tier_price_usd": 1.0,
             "patron_wallet": "Community_Patron_Holder"
         }
     ]
