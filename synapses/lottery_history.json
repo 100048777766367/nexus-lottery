@@ -250,5 +250,23 @@
             "total_pool_tickets": 141,
             "mathematical_formula": "int(proof_hash, 16) % 141 == 76"
         }
+    },
+    {
+        "round_id": 14,
+        "timestamp": 1797734678,
+        "winning_ticket": "TICKET-EP127-A113-0xfc2eb3",
+        "patron_wallet": "Community_Patron_Holder",
+        "proof_hash": "0x0ceace0b03acb9378071c108388dfc47c5e51f2ff31be399a759c1d69a7d1726",
+        "reward_usd": 26.22,
+        "ecosystem_funded_usd": 61.18,
+        "verification_data": {
+            "round_id": 14,
+            "timestamp": 1797734678,
+            "entropy_source": "DEFAULT_COSMIC_ENTROPY_SEED",
+            "proof_hash": "0x0ceace0b03acb9378071c108388dfc47c5e51f2ff31be399a759c1d69a7d1726",
+            "winning_index": 112,
+            "total_pool_tickets": 155,
+            "mathematical_formula": "int(proof_hash, 16) % 155 == 112"
+        }
     }
 ]
